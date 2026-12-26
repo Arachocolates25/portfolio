@@ -161,6 +161,13 @@ li{border-color:#8fd9f72b}
 #contact textarea{resize:vertical;min-height:130px}
 footer::before{font-size:12.4vw}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}.b::after,.go::after,.ct.pri::after{display:none}.tk div{display:flex;flex-wrap:wrap;justify-content:center;row-gap:4px}.k:hover{translate:none}.b:hover,.go:hover,.ct:hover,.mail:hover{transform:none}}
+
+/* V4.1: seamless portrait top + water-glass email button */
+@media(max-width:1024px){.ph img{-webkit-mask:linear-gradient(#0000,#0002 5%,#0007 11%,#000c 16%,#000 24%,#000 72%,#0000),linear-gradient(90deg,#0000,#000 12%,#000 88%,#0000);mask:linear-gradient(#0000,#0002 5%,#0007 11%,#000c 16%,#000 24%,#000 72%,#0000),linear-gradient(90deg,#0000,#000 12%,#000 88%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect}}
+#mail{min-height:42px;padding:8px 18px;gap:8px;font-size:.84rem;line-height:1;letter-spacing:.015em;white-space:nowrap;color:#f4fcff;border:1px solid #b5e9ff99;background:linear-gradient(#a9e6ff52,#5dc9f12e);box-shadow:inset 0 1px #ffffff80,inset 0 0 12px #8edcfb40,0 0 9.8px #7fd8ff54,0 0 23.8px 4.2px #5dc9f12a;animation:aura 4.5s ease-in-out infinite alternate}
+#mail svg{width:15px;height:15px}
+@keyframes aura{to{box-shadow:inset 0 1px #ffffff99,inset 0 0 16px #8edcfb59,0 0 12.6px #7fd8ff69,0 0 29.4px 6.3px #5dc9f13a}}
+@media(prefers-reduced-motion:reduce){#mail{animation:none}}
 </style></head><body>
 <script>
 /* Intro: once per session. Skipped on any storage error or reduced motion. Tap or key press skips. */
@@ -173,7 +180,7 @@ o.addEventListener('pointerdown',end);addEventListener('keydown',end);addEventLi
 <div class="pg" aria-hidden="true"></div><header><a href="#home"><b>Md. Rayhan Gazi</b></a><button id="mb" aria-expanded="false" aria-controls="nv">Menu</button>
 <nav id="nv"><a href="#about">About</a><a href="#work">Projects</a><a href="#expertise">Expertise</a><a href="#contact">Contact</a></nav></header>
 <main>
-<div class="hero" id="home"><div class="mw w"><a class="mail" id="mail" href="mailto:rayhan120y@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span>rayhan120y@gmail.com</span></a></div>
+<div class="hero" id="home"><div class="mw w"><a class="mail" id="mail" href="mailto:rayhan120y@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span>official@rayhangazi.com</span></a></div>
 <div class="ph"><img src="assets/portrait.webp" width="1326" height="1536" alt="Portrait of Md. Rayhan Gazi" fetchpriority="high"></div>
 <div class="w tx"><div><em>Hello, I’m</em><h1><span>Md. Rayhan</span> <span>Gazi</span></h1><ul class="roles"><li>Entrepreneur</li><li>Business Founder</li><li>Technology &amp; Digital Development Specialist</li></ul><p>I build at the meeting point of business and technology, from brand ideas to digital experiences. Founder of Ara Chocolates.</p><a class="b" href="#work">View my work</a><a class="b o" href="#contact">Get in touch</a></div></div></div>
 <div class="tk" aria-hidden="true"><div id="tk"></div></div>
