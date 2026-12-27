@@ -643,4 +643,5 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 const mk=m=>new IntersectionObserver(a=>a.forEach(x=>x.target.classList.toggle('out',!x.isIntersecting)),{rootMargin:m}),io=mk('-13% 0px -3% 0px'),top=mk('0px');
 q('#about h2,#about .w>p,#about .k,#expertise h2,#expertise .w>p,#expertise .g,#work h2,#work .w>p,#work article,.cta,.ad,#contact h2,#contact .w>p,#contact .gp,#faq .soc,#faq h2,#faq details,.ff .ring,.ff h2,.ff .role,.ff .fb,.ff .fn,.tx,.ph,.mw').forEach((e,i)=>{e.classList.add('sx');e.style.setProperty('--dir',i%2?1:-1);(e.matches('.tx,.ph,.mw')?top:io).observe(e)})})();
 </script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "7064a6ab0f0c41ce8c0ecf32b54ddc75"}'></script><!-- End Cloudflare Web Analytics -->
 </body></html>
